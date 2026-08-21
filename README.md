@@ -40,7 +40,7 @@ The project includes:
 
 ## Project Workflow
 
-
+```text
 Raw Data
    ↓
 Data Cleaning
